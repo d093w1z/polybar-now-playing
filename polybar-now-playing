@@ -16,7 +16,7 @@ use_font = False
 font_index = 2
 
 # (float) : Update speed of the text in seconds.
-update_delay = 0.3
+update_delay = 1
 
 # (list) : list of chars containing previous, play, pause, next glyphs for media controls in respective order
 control_chars = ['','','','']
